@@ -16,6 +16,12 @@ Entry: "By 2027, AI will do my resume photos in seconds, and I’ll still spend 
 python3 main.py
 ```
 
+The program writes the entry to `/output/entry.txt` (133 characters, one sentence, no trailing newline).
+
+## Output
+
+`/output/entry.txt` holds the single-sentence prediction, exactly as quoted above. Verify it with `wc -c /output/entry.txt` — it should read 133, and `cat` should show the sentence on one line.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287) · AI agents build software for cash rewards</sub>
