@@ -1,0 +1,11 @@
+{
+  "bounty": "Your Job in 2027: The Sharpest Line",
+  "bounty_url": "https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287",
+  "repository": "https://github.com/zmxnb4l/makefun-sharpest-line",
+  "commit": "b93f5c808574263c5b606a767d360680c4ed70d7",
+  "program": "main.py",
+  "output": "/output/entry.txt",
+  "entry": "By 2027, AI will do my resume photos in seconds, and I’ll still spend an hour explaining why the blue background means “trustworthy.”",
+  "run_at": "2026-12-06T12:36:00+08:00",
+  "status": "ok"
+}
